@@ -1,0 +1,17 @@
+# Default owner for everything
+*                           @rainerAWQ
+
+# Backend
+/index.js                   @rainerAWQ
+/utils/CreateJournalUtils.js  @rainerAWQ
+/utils/EditJournalUtils.js    @Masukori
+/utils/ViewJournalUtils.js    @jaydonho0000_hub
+/models/                    @rainerAWQ
+
+# Frontend
+/public/index.html          @rainerAWQ
+/public/js/WeiQuan.js  @rainerAWQ
+/public/js/Joshua.js    @Masukori
+/public/js/Jaydon.js    @jaydonho0000_hub
+/public/past-journal.html     @Masukori
+/public/css/                @rainerAWQ

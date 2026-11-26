@@ -1,0 +1,366 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Playfair Display', serif;
+}
+
+body {
+    background-color: #f5f4f0;
+    color: #262b15;
+    padding: 20px 40px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    background-color: #262b15;
+    color: #f5f4f0;
+    border-radius: 50px;
+    padding: 12px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto 30px auto;
+}
+
+.brand {
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: #f5f4f0;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.main-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.journal-entry {
+    background-color: #f5f4f0;
+    border: 1px solid #262b15;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* ---------- Past journal: entries ---------- */
+#pageMessage {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    min-height: 1.2em;
+    margin-bottom: 6px;
+}
+
+#pageMessage.error {
+    color: #8b0000;
+}
+
+#pageMessage.success {
+    color: #262b15;
+}
+
+.date-heading {
+    font-size: 0.95rem;
+    font-weight: 400;
+    margin: 12px 0 6px 4px;
+}
+
+.entry-card {
+    background-color: #aeb2aa;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 20px 14px 14px;
+    color: #f5f4f0;
+    cursor: pointer;
+}
+
+.entry-title {
+    font-size: 1rem;
+}
+
+.entry-header input {
+    flex: 1;
+    background-color: #f5f4f0;
+    color: #262b15;
+    border: none;
+    border-radius: 10px;
+    padding: 6px 10px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+}
+
+.chevron {
+    color: #262b15;
+    display: flex;
+    transition: transform 0.2s;
+}
+
+.entry-card.open .chevron {
+    transform: rotate(180deg);
+}
+
+.entry-body {
+    padding: 0 12px 14px;
+}
+
+.mood-label {
+    text-align: center;
+    color: #f5f4f0;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.entry-faces {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 14px;
+}
+
+.face {
+    background: none;
+    border: none;
+    padding: 0;
+    display: flex;
+    cursor: default;
+}
+
+.face img {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+}
+
+.face.editable {
+    cursor: pointer;
+}
+
+.face.editable:hover img {
+    transform: scale(1.08);
+}
+
+.entry-content,
+.entry-body textarea {
+    width: 100%;
+    min-height: 160px;
+    background-color: #f5f4f0;
+    color: #828674;
+    border-radius: 12px;
+    padding: 14px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.entry-body textarea {
+    border: none;
+    resize: vertical;
+    color: #262b15;
+}
+
+.entry-error {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #8b0000;
+    min-height: 1.2em;
+    margin: 8px 4px 0;
+}
+
+.entry-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.entry-actions button {
+    border: none;
+    border-radius: 50px;
+    padding: 11px 40px;
+    color: #f5f4f0;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.btn-edit,
+.btn-save {
+    background-color: #4a5cff;
+}
+
+.btn-delete {
+    background-color: #ff4a4a;
+}
+
+.btn-cancel {
+    background-color: #828674;
+}
+
+.entry-actions button:hover {
+    filter: brightness(0.9);
+}
+
+/* ---------- Journal form ---------- */
+.journal-form {
+    background-color: #aeb2aa;
+    border-radius: 20px;
+    padding: 16px 12px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.journal-form .form-heading {
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #f5f4f0;
+}
+
+.journal-form label {
+    color: #f5f4f0;
+    font-size: 1rem;
+}
+
+.journal-form input[type="text"],
+.journal-form textarea {
+    width: 100%;
+    background-color: #f5f4f0;
+    color: #262b15;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+}
+
+.journal-form input[type="text"]:focus,
+.journal-form textarea:focus {
+    outline: 2px solid #828674;
+}
+
+.journal-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* ---------- Mood selector ---------- */
+.mood-options {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 6px 0 10px;
+}
+
+.mood-option {
+    position: relative;
+    cursor: pointer;
+}
+
+/* Hide the default radio circle but keep it keyboard-accessible */
+.mood-option input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.mood-option img {
+    display: block;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+.mood-option .icon-selected {
+    display: none;
+}
+
+.mood-option:hover img {
+    transform: scale(1.05);
+}
+
+.mood-option input[type="radio"]:checked+.icon-default {
+    display: none;
+}
+
+.mood-option input[type="radio"]:checked~.icon-selected {
+    display: block;
+    transform: scale(1.1);
+}
+
+.mood-option input[type="radio"]:focus-visible~.icon-default,
+.mood-option input[type="radio"]:focus-visible~.icon-selected {
+    outline: 2px solid #262b15;
+    outline-offset: 2px;
+}
+
+/* ---------- Message + submit ---------- */
+#formMessage {
+    min-height: 1.2em;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0 4px;
+}
+
+#formMessage.success {
+    color: #262b15;
+}
+
+#formMessage.error {
+    color: #8b0000;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.journal-form button[type="submit"] {
+    background-color: #828674;
+    color: #f5f4f0;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 48px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.journal-form button[type="submit"]:hover:not(:disabled) {
+    background-color: #262b15;
+}
+
+.journal-form button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

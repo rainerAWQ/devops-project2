@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forest Journal - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand">Forest journal</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="past-journal.html">Past Journal</a>
+        </nav>
+    </header>
+
+    <main class="main-container">
+    </main>
+    <form id="journalForm" class="journal-form" novalidate>
+        <h2 class="form-heading">Today's Mood</h2>
+
+        <div class="mood-options">
+            <label class="mood-option">
+                <input type="radio" name="mood" value="Good">
+                <img src="images/good.png" alt="Good" class="icon-default">
+                <img src="images/good-selected.png" alt="" class="icon-selected">
+            </label>
+            <label class="mood-option">
+                <input type="radio" name="mood" value="Neutral">
+                <img src="images/neutral.png" alt="Neutral" class="icon-default">
+                <img src="images/neutral-selected.png" alt="" class="icon-selected">
+            </label>
+            <label class="mood-option">
+                <input type="radio" name="mood" value="Bad">
+                <img src="images/bad.png" alt="Bad" class="icon-default">
+                <img src="images/bad-selected.png" alt="" class="icon-selected">
+            </label>
+        </div>
+
+        <label for="title">Enter Journal Name:</label>
+        <input type="text" id="title" name="title" placeholder="Journal Title">
+
+        <label for="content">Write Journal</label>
+        <textarea id="content" name="content" maxlength="255" placeholder="Write your journal here..."></textarea>
+
+        <p id="formMessage" role="alert"></p>
+
+        <div class="form-actions">
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+    </main>
+
+    <script src="js/WeiQuan.js"></script>
+</body>
+
+</html>
